@@ -7,8 +7,8 @@ A simple blog built with **React**, **TanStack Query**, and — in two versions 
 | React Router | `/` |
 | TanStack Router | `/tanstack/` |
 
-**Live demo:** _add your Vercel/Netlify URL here_
-**Repository:** _add your GitHub URL here_
+**Live demo:** https://blog-app-seven-virid.vercel.app
+**Repository:** https://github.com/Cool2rustee/blog-app
 
 ## Features
 
@@ -23,12 +23,8 @@ A simple blog built with **React**, **TanStack Query**, and — in two versions 
 
 ## Screenshots
 
-_Add screenshots to a `docs/` folder and link them here:_
-
-```md
-![Home page](docs/home.png)
-![Post page](docs/post.png)
-```
+![Home page](docs/Blog Page.png)
+![Post page](docs/Load More Posts.png)
 
 ## Getting started
 
