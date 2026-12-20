@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/tanstack/(.*)", "destination": "/tanstack/index.html" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
